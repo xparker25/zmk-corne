@@ -51,7 +51,7 @@
    &kp TAB    &none     &kp AMPS   &kp STAR    &kp LPAR   &kp RPAR   &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4    &kp BSPC
    &kp CAPS   &none     &kp DOLLAR &kp PRCNT   &kp CARET  &kp LBKT   &kp MINUS     &none         &none          &none          &bt BT_CLR      &kp SQT
    &kp LSHFT  &kp PIPE  &kp EXCL   &kp AT      &kp HASH   &kp RBKT   &kp UNDER     &none         &none          &none          &none           &kp LGUI
-                    	             &kp LCTRL   &to 1      &kp RET    &kp SPACE     &to 0         &kp RALT
+                    	             &kp LCTRL   &to 1      &kp RET    &kp SPACE     &to 0         &kp LALT
                         >;
                 };
         };
