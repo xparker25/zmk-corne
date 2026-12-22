@@ -13,7 +13,7 @@
 #
 ---
 include:
-  - board: nrfmicro@1.3.0/nrf52840/zmk
+  - board: nice_nano@2.0.0//zmk
     shield: corne_left
-  - board: nrfmicro@1.3.0/nrf52840/zmk
+  - board: nice_nano@2.0.0//zmk
     shield: corne_right
